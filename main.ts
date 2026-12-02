@@ -6,7 +6,7 @@ import { initTables, solve, NAME } from './solver.mjs';
 
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const BUDGET = Number(process.env.RUBIK_BUDGET ?? 50000000);
+const BUDGET = Number(process.env.RUBIK_BUDGET ?? 90000000);
 initTables();
 for (const id of readdirSync(I).sort()) {
   const cube = Cube.fromFacelets(readFileSync(join(I, id, 'cube.txt'), 'utf8').trim());
